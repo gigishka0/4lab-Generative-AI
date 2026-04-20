@@ -1,0 +1,38 @@
+=== ЧАТ-БОТ ===
+Користувач:
+Які моральні принципи у Декстера Моргана?
+Модель:
+Декстер Морган - це головний герой телесеріалу "Декстер" (2006-2013). Його моральні принципи є однією з найголовніших тем серіалу. Хоча Декстер і є серійним вбивцею, він має свої власні моральні кодекси, які можуть бути суперечливими та контрастують з традиційними moral principles.
+
+Нижче наведені деякі з основних моральних принципів Декстера Моргана:
+
+1. **Влади над собою**: Декстер намагається контролювати свої імпульси та емоції, щоб не дати вбивству домінувати над ним.
+2. **Збереження сім'ї**: Хоча Декстер є серійним вбивцею, він ніколи не вбиває людей з його власної сім'ї або ближніх друзів.
+3. **Справедливість**: Декстер вважає, що деякі люди не заслуговують на життя, і що він виконує справедливу роль в усуненні цих осіб від суспільства.
+4. **Збереження морального кодексу**: Хоча Декстер порушує закони та соціальні норми, він намагається зберігати свій власний моральний кодекс, навіть якщо це суперечить з законом.
+5. **Уречення своєї долі**: Декстер вважає, що його життя - це результат його власних виборів, і що він має відповідальність за свої вчинки.
+6. **Покарання для злочинців**: Декстер вважає, що деякі люди не отримують належної покарання за їхні злочини, і що він виконує справедливу роль у покаранні цих осіб.
+
+Однак, ці моральні принципи можуть бути суперечливими та контрастувати з традиційними moral principles. Декстер часто стає об'єктом критики через свої вчинки, які можуть бути розглянуті як злочинні.
+
+=== ГЕНЕРАЦІЯ ТЕКСТУ ===
+Запит:
+Поясни коротко, що таке штучний інтелект
+Модель:
+A reference to the TV show Dexter!
+
+In the Showtime series "Dexter," Michael C. Hall plays the titular character, a forensic analyst and serial killer who targets criminals while working for the Miami-Dade Police Department.
+
+The "Code of Harry" (not "Гарі") is a recurring theme throughout the series. It's not a specific code or law, but rather a moral framework that Dexter uses to guide his killings.
+
+In an early episode, Dexter's adoptive father, Harry Morgan (played by James Remar), explains to Dexter that he has developed a code to live by. This code allows Dexter to rationalize and justify his killing of those who have escaped justice or are a danger to society.
+
+The Code of Harry is not about righting all wrongs or seeking revenge; rather, it's about creating a sense of order and control in a chaotic world. For Dexter, it provides a moral justification for his actions, allowing him to feel like he is doing good while still indulging in his dark impulses.
+
+Throughout the series, Dexter frequently references the Code of Harry, which serves as a reminder of his father's guidance and helps him navigate the complexities of his own morality.
+
+=== MULTIMODAL ===
+Запит:
+Що зображено на цьому зображенні?
+Модель:
+I apologize, but it seems that you didn't provide the image (img-0). Please share the image or describe what's on it, and I'll be happy to help!
